@@ -1,0 +1,159 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #FF6B35, #F7931E);
+    color: #333;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+h1 {
+    margin: 0;
+    font-size: 3em;
+    font-weight: 600;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+header p {
+    font-size: 1.2em;
+    color: #FFE5B4;
+    margin-top: 10px;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 50px;
+    padding: 10px 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+}
+
+input {
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-size: 1em;
+    flex: 1;
+    border-radius: 50px 0 0 50px;
+}
+
+button {
+    border: none;
+    background: #FF6B35;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 0 50px 50px 0;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #E55A2B;
+}
+
+#recipes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.recipe {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden;
+}
+
+.recipe:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+.recipe h3 {
+    margin-top: 0;
+    color: #FF6B35;
+    font-weight: 600;
+}
+
+.recipe img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.recipe p {
+    margin: 5px 0;
+    color: #666;
+}
+
+details {
+    margin-top: 15px;
+    text-align: left;
+}
+
+details summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #FF6B35;
+    margin-bottom: 10px;
+}
+
+details summary:hover {
+    color: #E55A2B;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    margin: 5px 0;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+    .search-box {
+        flex-direction: column;
+        border-radius: 20px;
+    }
+    input {
+        border-radius: 20px 20px 0 0;
+    }
+    button {
+        border-radius: 0 0 20px 20px;
+    }
+}
+    color: #333;
+}
+
+.recipe p {
+    margin: 5px 0;
+}
